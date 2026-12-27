@@ -17,6 +17,5 @@
   ],
   "theme_color": "#ffffff",
   "background_color": "#f5f9fa",
-  "display": "standalone",
-  "start_url": "/vants_weather_app/"
+  "display": "standalone"
 }
